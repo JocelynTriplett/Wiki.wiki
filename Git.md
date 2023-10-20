@@ -1,4 +1,4 @@
-### Delete local branches
+# Delete local branches
 
 Delete a single branch:    
 `git branch -D "branch-to-delete"`   
