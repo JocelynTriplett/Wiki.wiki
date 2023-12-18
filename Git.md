@@ -8,4 +8,4 @@ Delete all local branches except 'main' and others:
 `git branch | grep -v "main" | grep -v "branch-to-keep" | ... | xargs git branch -D`  
 
 # Show files changed in a commit 
-git show --stat SHA
+`git show --stat SHA`
